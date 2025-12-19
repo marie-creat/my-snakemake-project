@@ -1,0 +1,2 @@
+Файл: data/hello_world.txt
+Количество слов: 7
